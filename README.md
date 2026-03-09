@@ -1,2 +1,2 @@
 ## Hi there 👋
-Here's [**@Heliumray**](github.com/heliumray)'s Profile.
+Here's [**@Heliumray**](https://github.com/heliumray)'s Profile.
